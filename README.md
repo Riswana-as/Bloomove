@@ -1,0 +1,25 @@
+# Bloomove
+
+**Move together. Bloom together.**
+
+A community fitness website for women, made for the MyFit website competition at Saintgits College of Engineering, Pathamuttom.
+
+![Bloomove logo](logo/bloomove-icon.png)
+
+## Features
+
+- Pick how your body feels and get a short, timed home workout
+- 25 exercises with real how-to videos, body lines and slow motion
+- Protein, vitamin and mineral guide for each exercise, with Kerala foods
+- Build a squad with friends, share a workout on WhatsApp and fill a weekly ring together
+- Works on phones and computers
+
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+Built with plain HTML, CSS and JavaScript. Everything a visitor logs stays in their own browser.
+
+## Credits
+
+Photos and videos are free stock from Pexels, Mixkit and Unsplash. Font: Anek Malayalam, from Google Fonts.

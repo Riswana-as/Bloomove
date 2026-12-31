@@ -12,7 +12,7 @@ A community fitness website for women, made for the MyFit website competition at
 - 25 exercises with real how-to videos, body lines and slow motion
 - Protein, vitamin and mineral guide for each exercise, with Kerala foods
 - Build a squad with friends, share a workout on WhatsApp and fill a weekly ring together
-- One-minute breathing exercise with a flower that opens and closes
+- One-minute breathing session that opens over the whole screen, also offered as a cool-down after a workout
 - Works on phones and computers
 
 ## Run it

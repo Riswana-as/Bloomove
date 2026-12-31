@@ -11,7 +11,7 @@ A community fitness website for women, made for the MyFit website competition at
 - Pick how your body feels and get a short, timed home workout
 - 25 exercises with real how-to videos, body lines and slow motion
 - Protein, vitamin and mineral guide for each exercise, with Kerala foods
-- Build a squad with friends, share a workout on WhatsApp and fill a weekly ring together
+- Build a squad with friends, share a workout on WhatsApp and take a one-minute breathing break
 - One-minute breathing session that opens over the whole screen, also offered as a cool-down after a workout
 - Works on phones and computers
 

@@ -9,7 +9,7 @@ A community fitness website for women, made for the MyFit website competition at
 ## Features
 
 - Pick how your body feels and get a short, timed home workout
-- 25 exercises with real how-to videos, body lines and slow motion
+- 25 exercises on one matching studio background, with real how-to videos, moving body lines and slow motion
 - Protein, vitamin and mineral guide for each exercise, with Kerala foods
 - Build a squad with friends, share a workout on WhatsApp and take a one-minute breathing break
 - One-minute breathing session that opens over the whole screen, also offered as a cool-down after a workout
@@ -23,4 +23,4 @@ Built with plain HTML, CSS and JavaScript. Everything a visitor logs stays in th
 
 ## Credits
 
-Photos and videos are free stock from Pexels, Mixkit and Unsplash. Font: Anek Malayalam, from Google Fonts.
+Photos and videos are free stock from Pexels, Mixkit and Unsplash. Some video backgrounds were changed. Font: Anek Malayalam, from Google Fonts.
